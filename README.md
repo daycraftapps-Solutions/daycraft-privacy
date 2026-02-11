@@ -1,0 +1,2 @@
+# daycraft-privacy
+Privacy Policy
